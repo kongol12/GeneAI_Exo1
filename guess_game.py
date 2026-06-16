@@ -7,7 +7,7 @@ print("Bienvenue dans Guess the Number")
 #LA FONCTION PRINT() EST UTILISÉE POUR AFFICHER UN MESSAGE DE BIENVENUE À L'UTILISATEUR.
 while True:
     guess = int(input("Devinez un nombre au choix: "))
-
+#ici, LA FONCTION INPUT() EST UTILISÉE POUR DEMANDER À L'UTILISATEUR DE DEVINER UN NOMBRE, ET LA FONCTION INT() CONVERTIT LA CHAÎNE DE CARACTÈRES EN UN ENTIER.
     if guess < number:
         print("Le nombre est trop petit")
     elif guess > number:
