@@ -1,8 +1,10 @@
 import random
-
+#NOTRE VARIABLE QUI VA STOCKER LE NOMBRE ALÉATOIRE ENTRE 1 ET 100
 number = random.randint(1, 100)
+#LA FONCTION RANDINT() EST UTILISÉE POUR GÉNÉRER UN NOMBRE ALÉATOIRE ENTRE 1 ET 100 INCLUS.
 
 print("Bienvenue dans Guess the Number")
+#LA FONCTION PRINT() EST UTILISÉE POUR AFFICHER UN MESSAGE DE BIENVENUE À L'UTILISATEUR.
 
 while True:
     guess = int(input("Devinez le nombre : "))
