@@ -10,6 +10,8 @@ while True:
 #ici, LA FONCTION INPUT() EST UTILISÉE POUR DEMANDER À L'UTILISATEUR DE DEVINER UN NOMBRE, ET LA FONCTION INT() CONVERTIT LA CHAÎNE DE CARACTÈRES EN UN ENTIER.
     if guess < number:
         print("Le nombre est trop petit")
+        #ici, LA FONCTION PRINT() EST UTILISÉE POUR INFORMER L'UTILISATEUR QUE LE NOMBRE DEVINÉ EST TROP PETIT.
+        
     elif guess > number:
         print("Le nombre est trop grand")
     else:
