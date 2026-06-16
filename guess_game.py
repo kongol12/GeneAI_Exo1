@@ -15,7 +15,9 @@ while True:
     elif guess > number:
         print("Le nombre est trop grand")
         #affichage d'un message pour informer l'utilisateur que le nombre deviné est trop grand.
-        
+
     else:
         print("Bravo ! Vous avez deviné le nombre.")
+        #affichage d'un message pour informer l'utilisateur qu'il a deviné le nombre correctement.
+
         break
