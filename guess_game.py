@@ -17,6 +17,8 @@ while True:
     elif guess > number:
         #ceci, LA CONDITION ELSE EST UTILISÉE POUR GÉRER LE CAS OÙ LE NOMBRE DEVINÉ EST ÉGAL AU NOMBRE ALÉATOIRE. SI C'EST LE CAS, UN MESSAGE DE FÉLICITATIONS EST AFFICHÉ ET LA BOUCLE EST INTERROMPUE.
         print("Le nombre est trop grand")
+        #ici, LA CONDITION ELSE EST UTILISÉE POUR GÉRER LE CAS OÙ LE NOMBRE DEVINÉ EST ÉGAL AU NOMBRE ALÉATOIRE. SI C'EST LE CAS, UN MESSAGE DE FÉLICITATIONS EST AFFICHÉ ET LA BOUCLE EST INTERROMPUE.
+        
     else:
         print("Bravo ! Vous avez deviné le nombre.")
         break
