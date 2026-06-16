@@ -21,3 +21,4 @@ while True:
         #affichage d'un message pour informer l'utilisateur qu'il a deviné le nombre correctement.
 
         break
+    #LA BOUCLE WHILE CONTINUE JUSQU'À CE QUE L'UTILISATEUR DEVINE LE NOMBRE CORRECTEMENT, ET LE MOT-CLÉ BREAK EST UTILISÉ POUR SORTIR DE LA BOUCLE LORSQUE LE NOMBRE EST DEVINÉ.
