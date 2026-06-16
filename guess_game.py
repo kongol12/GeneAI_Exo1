@@ -5,14 +5,13 @@ number = random.randint(1, 100)
 
 print("Bienvenue dans Guess the Number")
 #LA FONCTION PRINT() EST UTILISÉE POUR AFFICHER UN MESSAGE DE BIENVENUE À L'UTILISATEUR.
-
 while True:
-    guess = int(input("Devinez le nombre : "))
+    guess = int(input("Devinez un nombre au choix: "))
 
     if guess < number:
-        print("Trop petit")
+        print("Le nombre est trop petit")
     elif guess > number:
-        print("Trop grand")
+        print("Le nombre est trop grand")
     else:
-        print("Correct !")
+        print("Bravo ! Vous avez deviné le nombre.")
         break
