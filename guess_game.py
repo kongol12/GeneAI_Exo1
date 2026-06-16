@@ -11,9 +11,11 @@ while True:
     if guess < number:
         print("Le nombre est trop petit")
         #ici, LA FONCTION PRINT() EST UTILISÉE POUR INFORMER L'UTILISATEUR QUE LE NOMBRE DEVINÉ EST TROP PETIT.
-        
+
     elif guess > number:
         print("Le nombre est trop grand")
+        #affichage d'un message pour informer l'utilisateur que le nombre deviné est trop grand.
+        
     else:
         print("Bravo ! Vous avez deviné le nombre.")
         break
